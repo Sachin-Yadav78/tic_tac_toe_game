@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: #f0f0f5;
+  user-select: none;
+  padding: 1em;
+}
+
+h1 {
+  margin-bottom: 0.3em;
+  font-weight: 700;
+  font-size: 3rem;
+  letter-spacing: 0.1em;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+#mode-selection {
+  margin-bottom: 1.5em;
+  background: rgba(255,255,255,0.15);
+  padding: 1.5em 2em;
+  border-radius: 15px;
+  box-shadow:
+    inset 0 0 10px rgba(0,0,0,0.2),
+    0 4px 6px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+#mode-selection h2 {
+  margin-top: 0;
+  margin-bottom: 1em;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #f0f0f5;
+}
+
+.mode-button {
+  cursor: pointer;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  padding: 0.75em 2.5em;
+  margin: 0 0.5em;
+  border-radius: 30px;
+  color: #f0f0f5;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  user-select: none;
+}
+.mode-button:hover, .mode-button:focus {
+  background: linear-gradient(135deg, #5a6bdd, #5c3e9a);
+  outline: none;
+}
+
+#game-container {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+}
+
+#status {
+  margin-bottom: 1em;
+  font-size: 1.25rem;
+  font-weight: 600;
+  min-height: 1.5em;
+  text-align: center;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 15px;
+  user-select: none;
+}
+
+.cell {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  box-shadow:
+    inset 0 0 10px rgba(0,0,0,0.2),
+    0 4px 6px rgba(0,0,0,0.3);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 900;
+  color: #f0f0f5;
+  transition: background-color 0.25s, color 0.3s;
+}
+
+.cell:hover:not(.disabled) {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.cell.disabled {
+  cursor: default;
+  color: #aaaaaa;
+}
+
+#reset {
+  margin-top: 1.5em;
+  padding: 0.5em 2em;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #f0f0f5;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#reset:hover {
+  background: linear-gradient(135deg, #5a6bdd, #5c3e9a);
+}
